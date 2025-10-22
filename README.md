@@ -149,8 +149,10 @@ Push nhánh: git push origin feature/ten-tinh-nang.
 
 Tạo Pull Request để thảo luận và hợp nhất.
 
-🧑‍💻 Nhóm phát triển
-Thành viên	Vai trò	Nhiệm vụ chính
-Vũ Lưu Minh Toàn	Leader	Quản lý tiến độ, API, tích hợp mô hình
-Trịnh Sơn	Developer	Xử lý dữ liệu, huấn luyện AI, tài liệu kỹ thuật
-Bùi Nguyễn Kiều Linh	UI/UX	Dashboard, giao diện người dùng, kiểm thử
+## 🧑‍💻 Nhóm phát triển
+
+| **Thành viên**          | **Vai trò**  | **Nhiệm vụ chính** |
+|--------------------------|--------------|---------------------|
+| **Vũ Lưu Minh Toàn**     | Leader       | Quản lý tiến độ, API, tích hợp mô hình |
+| **Trịnh Sơn**            | Developer    | Xử lý dữ liệu, huấn luyện AI, tài liệu kỹ thuật |
+| **Bùi Nguyễn Kiều Linh** | UI/UX        | Dashboard, giao diện người dùng, kiểm thử |
